@@ -20,7 +20,7 @@ pub fn main() {
   |> io.println()
 }
 
-fn read_conent(is_actual: Bool) {
+fn read_content(is_actual: Bool) {
   let path = case is_actual {
     True -> "./input/day01/actual.txt"
     False -> "./input/day01/sample.txt"
@@ -40,7 +40,7 @@ fn least_common_n(counter: counter.Counter(a), n: Int) {
 }
 
 fn part1(is_acutal: Bool) -> Int {
-  read_conent(is_acutal)
+  read_content(is_acutal)
   |> counter.from_list()
   |> counter.most_common_n(3)
   |> list.map(pair.first)
@@ -49,7 +49,7 @@ fn part1(is_acutal: Bool) -> Int {
 }
 
 fn part2(is_actual: Bool) -> Int {
-  read_conent(is_actual)
+  read_content(is_actual)
   |> counter.from_list
   |> least_common_n(3)
   |> list.map(pair.first)
